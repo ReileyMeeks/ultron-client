@@ -1,0 +1,16 @@
+{
+  "client_id": "https://reileymeeks.github.io/ultron-client/ultron-client.json",
+  "client_name": "Ultron",
+  "redirect_uris": [
+    "http://127.0.0.1:8420/v1/oauth/callback",
+    "http://localhost:8420/v1/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
